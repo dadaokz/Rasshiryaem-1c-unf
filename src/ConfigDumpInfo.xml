@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Пользователи" id="dca2ccc2-7614-404c-a27a-49ae6c38ba51" configVersion="868343e775f69261c07c33331ec4720471ca6264"/>
+		<Metadata name="Catalog.Пр_ПравилаРаспределенияРасходов" id="0b30c5aa-bf13-4d1e-858e-a2e16a2e325f" configVersion="b6f1d6f87eb3bb8c1f94eb3f0d0e9eeda1d6dc71">
+			<Metadata name="Catalog.Пр_ПравилаРаспределенияРасходов.Attribute.Комментарий" id="66a244b6-99f7-4ec3-a3dc-5641678ec1fc"/>
+			<Metadata name="Catalog.Пр_ПравилаРаспределенияРасходов.TabularSection.Проекты" id="8d14ca2d-ca22-4587-95c1-bf1b9af45d14"/>
+			<Metadata name="Catalog.Пр_ПравилаРаспределенияРасходов.TabularSection.Проекты.Attribute.Проект" id="bab3d63a-6674-4c11-91dd-3f9095d77b38"/>
+			<Metadata name="Catalog.Пр_ПравилаРаспределенияРасходов.Attribute.СтатьяРасходов" id="c4851f0d-4039-4a3c-999d-cfa3c2f1d875"/>
+			<Metadata name="Catalog.Пр_ПравилаРаспределенияРасходов.Attribute.Автор" id="dda3bed1-b9fd-4e27-9794-c9410a3236c3"/>
+			<Metadata name="Catalog.Пр_ПравилаРаспределенияРасходов.Attribute.ДатаИзменения" id="e7475cb7-2756-471e-8698-227a5ffda5df"/>
+		</Metadata>
+		<Metadata name="Catalog.Пр_ПравилаРаспределенияРасходов.ObjectModule" id="0b30c5aa-bf13-4d1e-858e-a2e16a2e325f.0" configVersion="584e2de722b51c2067330ad589a0bbb401dd2501"/>
+		<Metadata name="Catalog.Пр_ТестовыйСправочник" id="a8a66a06-94a1-4785-a33d-dc237ff70a56" configVersion="ad7e8aa06722b96932fb3b974bedc441555b52ce"/>
+		<Metadata name="Catalog.Проекты" id="74bde349-5fbf-4072-b42c-d759a4e50560" configVersion="7fa463644a926485e8b5dc013257ad0ed3d980ce"/>
+		<Metadata name="Configuration.Расширение" id="39a35245-e6bc-4699-a305-20d4f7bb0581" configVersion="a3457f007e888d6f8f8bf012f73b3b955cb13b86"/>
+		<Metadata name="Document.ЗакрытиеМесяца" id="ec04b0ea-b8bf-48fb-853c-ebfc301b0554" configVersion="2a7adfef4bc1e2252f42e45bbe37832881638763"/>
+		<Metadata name="Document.ЗакрытиеМесяца.ObjectModule" id="ec04b0ea-b8bf-48fb-853c-ebfc301b0554.0" configVersion="adc8910d3e1642e1176a72316cd195d452a8008f"/>
+		<Metadata name="Enum.БазыРаспределенияРасходов" id="c1cecc0a-5f58-4677-809e-5c56402fee0d" configVersion="3ea6273263a6af60a93511684199ee595a305d28">
+			<Metadata name="Enum.БазыРаспределенияРасходов.EnumValue.Пр_РаспределениеПоСпискуПроектов" id="ec36f0c5-2c54-469d-b5ac-f9ed70cb60fd"/>
+		</Metadata>
+		<Metadata name="InformationRegister.Пр_ИсторияПравилРаспределения" id="c22875a1-969b-4c4d-bf02-8795c81865fc" configVersion="02418b9000590e871487abff1d9bad53a0561b9c">
+			<Metadata name="InformationRegister.Пр_ИсторияПравилРаспределения.Dimension.Правило" id="28932862-718b-448c-b89a-e0c9266d0f9a"/>
+			<Metadata name="InformationRegister.Пр_ИсторияПравилРаспределения.Dimension.ДатаИзменения" id="86fee5d0-f1be-4306-9d49-fb694eb81887"/>
+			<Metadata name="InformationRegister.Пр_ИсторияПравилРаспределения.Attribute.Автор" id="bee91b2c-b89c-4b49-af76-b9426e012045"/>
+			<Metadata name="InformationRegister.Пр_ИсторияПравилРаспределения.Attribute.Комментарий" id="d58307b5-7a82-4b0f-942a-d1d4fa0e2596"/>
+			<Metadata name="InformationRegister.Пр_ИсторияПравилРаспределения.Resource.СоставПроектов" id="d6d273e2-5400-4e0f-abf2-66cbf52c5ef0"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="0dd71eb3-e726-4522-8236-61ce35a6b422" configVersion="2106d2ce399255e3370c155a0ceb9265081a0c3b"/>
+		<Metadata name="Role.пр_РольРаспределенияРасходов" id="3a33cd7d-a629-45f9-b0ef-5651e86d64e0" configVersion="3a3e2f781b2e199e7208427fea2cd2b7296f7bcb"/>
+		<Metadata name="Role.пр_РольРаспределенияРасходов.Rights" id="3a33cd7d-a629-45f9-b0ef-5651e86d64e0.0" configVersion="545d3f59c93abb3875de74e8a3479323967099e5"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
